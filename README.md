@@ -1,71 +1,79 @@
-# Hi, I'm Prashant Bartaula 👋
+# Prashant Bartaula
 
-### Aspiring Software Engineer | JavaScript & Modern Web Technologies
+### Aspiring Software Engineer | NodeJs & Modern Web Technologies
 
-I'm a Full-Stack Developer from Nepal interested in building practical, scalable, and user-focused web applications.
+I'm a Full-Stack Software Developer from Nepal interested in building practical, scalable, and user-focused applications.
 
-My primary focus has been JavaScript and its ecosystem, working across frontend and backend development. I'm currently expanding my expertise in backend engineering, database architecture, Linux, containerization, and deployment workflows.
+My primary focus is JavaScript and its ecosystem, with experience across frontend and backend development. I'm currently expanding my knowledge of backend architecture, database design, system administration, containerization, and deployment workflows.
 
-I enjoy learning how things work under the hood, experimenting with new technologies, and turning ideas into functional applications.
-
----
-
-### Technical Skills
-
-**Frontend**
-- JavaScript, TypeScript, React
-- HTML5, CSS3, Tailwind CSS
-- GSAP, Framer Motion
-
-**Backend**
-- Node.js, Express.js
-- REST APIs, JWT Authentication
-- Prisma ORM
-
-**Databases**
-- PostgreSQL, MySQL, MongoDB
-- Redis
-
-**Languages**
-- JavaScript, TypeScript
-- Python, PHP
-- Java, C, C++
-
-**Tools & Technologies**
-- Git & GitHub
-- Linux, Ubuntu
-- Docker, GitHub Actions
-- Postman
-- Ollama and other local AI inference tools
-- AI-assisted development workflows
+I enjoy exploring new technologies, understanding how systems work under the hood, and turning ideas into functional software.
 
 ---
 
-### Currently Working On
+### Tech Stack
 
-- Building **HimaCraft**, a full-stack e-commerce platform using React, TypeScript, Node.js, PostgreSQL, Prisma, Bullmq and Prisma.
-- Deepening my understanding of backend architecture, database design, and application security.
-- Learning Docker, CI/CD, Linux system administration, and deployment practices.
-- Exploring AI-assisted development, AI engineering and local LLM inference.
+| Frontend | Backend |
+|:---|:---|
+| JavaScript, TypeScript | Node.js, Express.js |
+| React, Tailwind CSS | REST APIs, JWT Authentication |
+| GSAP, Framer Motion | Prisma ORM |
+
+| Databases | Tools & Infrastructure |
+|:---|:---|
+| PostgreSQL, MySQL, MongoDB | Git, GitHub, Postman |
+| Redis | Linux, Ubuntu, Docker |
+| Cloudinary | GitHub Actions |
+
+**Other Languages:** Python, PHP, Java, C, C++
+
+**Exploring:** Advanced TypeScript, backend architecture, CI/CD, system administration, local LLM inference, and AI-assisted development.
 
 ---
 
-### Selected Projects
+### Featured Projects
 
-**HimaCraft** — Full-Stack E-commerce Platform
+**1. HimaCraft — Full-Stack E-commerce Platform**
 
-A niche e-commerce platform focused on showcasing and selling Nepali Pashmina products and handicrafts, with an emphasis on modern architecture, secure authentication, and scalable backend development.
+A niche e-commerce platform focused on Nepali Pashmina products and handicrafts. Built with a modern full-stack architecture, emphasizing secure authentication, payment processing, inventory management, and scalable backend development.
 
-**Personal Blog** - Full-stack Blog Application
+**2. Personal Blog — Full-Stack Blogging Platform**
 
+A full-stack blogging application built with React, Vite, Express, MongoDB, and Cloudinary. Features persistent bookmarks and reading lists, post analytics, draft and scheduled publishing, and Redis caching.
 
+**3. Sign Language Detection — Machine Learning**
+
+An American Sign Language recognition system using MediaPipe for hand landmark extraction and Scikit-learn's Random Forest classifier for gesture recognition. Supports both pretrained models and a self-training workflow for collecting custom gesture data and training models.
+
+**4. CamWatch — Local Security Monitoring Platform**
+
+A local security-monitoring platform that streams webcam video and audio using WebRTC, detects motion through OpenCV, captures event snapshots, and provides camera status through an authenticated web dashboard.
 
 ---
 
-### Connect With Me
+### Currently Learning & Exploring
 
-- **LinkedIn:** [linkedin.com/in/prashantbartaula](https://www.linkedin.com/in/prashantbartaula/)
-- **GitHub:** [github.com/bartaulaprashant](https://github.com/bartaulaprashant)
+- Backend architecture and scalable application design
+- PostgreSQL optimization and Redis
+- Docker, Linux system administration, and CI/CD
+- Application deployment and infrastructure management
+- Local AI inference and AI-assisted development workflows
+
+---
+
+### GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bartaulaprashant&show_icons=true&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bartaulaprashant&layout=compact&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=bartaulaprashant&hide_border=true)
+
+---
+
+### Let's Connect
+
+- **LinkedIn:** [Prashant Bartaula](https://www.linkedin.com/in/prashantbartaula/)
+- **GitHub:** [bartaulaprashant](https://github.com/bartaulaprashant)
 - **Portfolio:** Coming Soon
 
-I'm always interested in connecting with developers, collaborating on projects, and exploring opportunities to grow as a software engineer.
+Always open to connecting with developers, collaborating on interesting projects, and exploring full-stack development opportunities.
